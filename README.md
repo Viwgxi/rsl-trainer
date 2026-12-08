@@ -60,3 +60,35 @@
 
 Подготовка данных, выбор и обучение модели машинного обучения.
 Проект находится в разработке.
+
+## Используемые датасеты
+
+### Bukva
+
+Датасет для распознавания букв русского жестового языка.
+
+- Авторы: Karina Kvanchiani, Petr Surovtsev, Alexander Nagaev, Elizaveta Petrova, Alexander Kapitanov.
+- Год: 2024.
+- Источник: https://github.com/ai-forever/bukva
+- Научная статья: https://arxiv.org/abs/2410.08675
+- Лицензия: https://github.com/ai-forever/bukva/blob/main/license/en_us.pdf
+
+### Slovo
+
+Датасет для распознавания слов и жестов русского жестового языка.
+
+- Авторы: Alexander Kapitanov, Karina Kvanchiani, Alexander Nagaev, Elizaveta Petrova.
+- Год: 2023.
+- Источник: https://github.com/hukenovs/slovo
+- Научная статья: https://arxiv.org/abs/2305.14527
+- Лицензия: https://github.com/GromoVladimir/RSLD/blob/main/license/ru.pdf
+
+### Обработка данных
+
+Для обучения модели предусмотрено извлечение координат ключевых точек рук с помощью MediaPipe.
+
+Датасеты предоставляются на условиях оригинальных публичных лицензий с указанием авторства и сохранением условий, без гарантий.
+
+## Лицензия проекта
+
+Лицензия собственного программного кода не распространяется на сторонние датасеты и не заменяет их оригинальные лицензии.
